@@ -1,4 +1,17 @@
-.idea/
-.env
+# Игнорируем скомпилированные бинарники
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+myapp
+main
+
+# Игнорируем временные файлы
+tmp/
 vendor/
-bin/
+
+# Игнорируем файлы IDE (VSCode, JetBrains)
+.vscode/
+.idea/
+
